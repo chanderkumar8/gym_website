@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #ff6a00;
+  --color-brand-black: #101010;
+  --color-brand-card: #1d1d1d;
+  --font-heading: "Oswald", sans-serif;
+}
